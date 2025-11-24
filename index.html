@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Tanguturu Naveen</title>
+
+  <!-- favicon / logo (place the image file in assets/) -->
+  <link rel="icon" href="assets/logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- AOS (optional for scroll animations) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- project styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- DAY tasks comments -->
+  <!-- 
+    DAY 2: CSS STYLING (DESIGN & BRANDING)
+    DAY 3: NAVBAR + LAYOUT
+    DAY 4: PROJECTS SECTION + UI ENHANCEMENTS
+    DAY 5: JAVASCRIPT BASICS + INTERACTIVITY
+    (Day 5 tasks implemented: theme toggle, scroll-to-top, DOM interactions)
+  -->
+
+  <header>
+    <div class="container header-inner" id="site-header">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <div class="logo" aria-hidden="true">
+          <img src="assets/logo.png" alt="TN logo">
+        </div>
+        <span class="site-title">Tanguturu Naveen Portfolio</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internships">Internships</a></li>
+          <li><a href="#technical skills">Technical Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Theme toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-pressed="false" title="Toggle dark / light mode">
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel">Dark</span>
+        </button>
+
+        <!-- Hamburger / mobile toggle -->
+        <button class="nav-toggle" id="nav-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="hamburger" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile nav panel -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+      <ul class="nav-list">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#internships" class="mobile-link">Internships</a></li>
+        <li><a href="#technical skills" class="mobile-link">Technical Skills</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Home / Hero -->
+    <section id="home">
+      <div class="hero">
+        <div class="hero-left">
+          <h2>Welcome to My Journey in Tech 👨‍💻🚀</h2>
+          <p>Explore my journey, projects, skills, and achievements as I grow in the world of software development.</p>
+          <a class="btn" href="#projects">View My Projects</a>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <img src="assets/day2.png">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <p>My name is Tanguturu Naveen, and I am a motivated Computer Science and Engineering student passionate about learning, building, and improving. I have strong skills in Python, HTML, CSS, MySQL, and full-stack development, and I enjoy creating clean, user-friendly applications. My internships and projects have enhanced my problem-solving abilities, communication skills, and adaptability. I am hardworking, creative, and focused on continuous growth. With a strong interest in software development, I aim to contribute to impactful projects and build a successful career in the tech industry.</p>
+    </section>
+
+    <!-- Projects (Day 4 content present) -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects <small id="project-count" style="font-weight:600;color:var(--muted);font-size:0.95rem;margin-left:0.6rem;"></small></h2>
+      <p class="projects-intro">A few projects showcasing skills in web development, Python, and data visualization.</p>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <article class="project-card fade-up">
+          <div class="project-media">
+            <img src="assets/project1.png" alt="Portfolio project screenshot">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Personal Portfolio</h3>
+            <p class="project-desc">A detail-oriented developer skilled in Python, HTML, CSS, and MySQL, recognized for strong problem-solving, clear communication, teamwork, and adaptability, consistently delivering efficient, reliable, and user-focused technical solutions across diverse projects.</p>
+            <div class="project-meta">
+              <span class="project-badge">HTML</span>
+              <span class="project-badge">CSS</span>
+              <span class="project-badge">JavaScript</span>
+              <a class="project-cta" href="#projects">View</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card fade-up">
+          <div class="project-media">
+                <img src="assets/project2.png" alt="Portfolio project screenshot">
+
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Online Voting System Using Face Recognition</h3>
+            <p class="project-desc">An online voting system that uses face recognition to verify voter identity, prevent duplication, enhance security, ensure authenticity, and enable safe, reliable, remote digital elections.</p>
+            <div class="project-meta">
+              <span class="project-badge">Python</span>
+              <span class="project-badge">Flask</span>
+              <span class="project-badge">Machine Learning</span>
+              <a class="project-cta" href="#projects">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card fade-up">
+          <div class="project-media">
+             <img src="assets/project3.png" alt="Portfolio project screenshot">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">CSP (Community Service Project) – Silkworm Lifecycle Study Project.</h3>
+            <p class="project-desc">This CSP project studies the silkworm lifecycle, covering rearing, cocoon formation, and silk extraction, highlighting scientific learning, sustainability, and the agricultural and industrial importance of sericulture.</p>
+            <div class="project-meta">
+              <span class="project-badge">Documentation</span>
+              <span class="project-badge">Teamwork</span>
+              <a class="project-cta" href="#projects">Explore</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Internships -->
+    <section id="internships">
+      <h2>Internships</h2>
+      <div class="intern-list">
+        <div class="intern-item">
+          <span>Trainee at Codegnan Institute</span>
+          <small>Jul - Jan 2025</small>
+        </div>
+
+      <div class="intern-list">
+        <div class="intern-item">
+          <span>Python Full Stack Internship</span>
+          <small>Jan - May 2024</small>
+        </div>
+        <div class="intern-item">
+          <span>Communication Skills (WADWANI Foundation)</span>
+          <small>Aug - Nov 2022</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+  <section id="technical skills">
+    <h2>Technical Skills</h2>
+    <div class="service-cards">
+      <div class="card"><h3>Programming</h3><p>Python, JavaScript</p></div>
+      <div class="card"><h3>Web Development</h3><p>HTML, CSS, Full-Stack</p></div>
+      <div class="card"><h3>Machine Learning</h3><p>ML Algorithms, Model Training, Pandas, NumPy, Scikit-Learn</p></div>
+      <div class="card"><h3>Database</h3><p>MySQL</p></div>
+      <div class="card"><h3>Data Visualization</h3><p>Power BI</p></div>
+      <div class="card"><h3>Tools</h3><p>Git, VS Code, MS Office</p></div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input id="name" type="text" placeholder="Your Name" required>
+      <input id="email" type="email" placeholder="Your Email" required>
+      <input id="subject" type="text" placeholder="Subject" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="status"></p>
+    </form>
+  </section>
+
+
+  </main>
+
+  <footer>
+    <p>📍 6/68-1 Patha Chitvel, Chitvel Mandal, Annamayya District, Andhra Pradesh, 516104</p>
+    <p>📧 naveennaveen3714@gmail.com | 📞 +91 8466004030</p>
+    <p>🔗 <a href="https://linkedin.com/in/tanguturunaveen" target="_blank" style="color:#00e5ff">LinkedIn</a></p>
+    <p>© 2025 Tanguturu Naveen</p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top">↑</button>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- project script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
